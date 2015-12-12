@@ -68,39 +68,40 @@ Options *require* all three settings set at all times
     - DefaultValue = 1.0, 1.0, 1.0, 1.0
 
 **GUIName** and **GUIDescription** localization
+
 This option can be localized depending on specific cultures. to replaze the default value for a specific culture just add a new key with a specific culture suffix. for example for spanish and german overrides:
-GUIName.SPA =
-GUIDescription.SPA = 
-GUIName.GER =
-GUIDescription.GER = 
+- GUIName.SPA =
+- GUIDescription.SPA = 
+- GUIName.GER =
+- GUIDescription.GER = 
 
 The available codes are:
 
-CATALAN ".CAT"
-CZECH ".CZE"
-GERMAN ".GER"
-ENGLISH ".ENG"
-SPANISH ".SPA"
-FRENCH, ".FRE"
-ITALIAN ".ITA"
-HUNGARIAN ".HUN"
-DUTCH ".DUT"
-NORWEGIAN BOKMAL ".NOR"
-POLISH ".POL"
-PORTUGUESE ".POR"
-PORTUGUESE BRAZILIAN ".BRA"
-SERBIAN ".SER"
-SWEDISH ".SWE"
-TURKISH ".TUR"	
-GREEK ".GRE"
-RUSSIAN ".RUS"
-HEBREW ".HEB"
-ARABIC ".ARA"
-FARSI ".FAR"
-KOREAN ".KOR"
-JAPANESE ".JAP"
-CHINESE SIMPLIFIED ".CHS"
-CHINESE TRADITIONAL ".CHT"
+- CATALAN ".CAT"
+- CZECH ".CZE"
+- GERMAN ".GER"
+- ENGLISH ".ENG"
+- SPANISH ".SPA"
+- FRENCH ".FRE"
+- ITALIAN ".ITA"
+- HUNGARIAN ".HUN"
+- DUTCH ".DUT"
+- NORWEGIAN BOKMAL ".NOR"
+- POLISH ".POL"
+- PORTUGUESE ".POR"
+- PORTUGUESE BRAZILIAN ".BRA"
+- SERBIAN ".SER"
+- SWEDISH ".SWE"
+- TURKISH ".TUR"	
+- GREEK ".GRE"
+- RUSSIAN ".RUS"
+- HEBREW ".HEB"
+- ARABIC ".ARA"
+- FARSI ".FAR"
+- KOREAN ".KOR"
+- JAPANESE ".JAP"
+- CHINESE SIMPLIFIED ".CHS"
+- CHINESE TRADITIONAL ".CHT"
 
 There are two optional setting that all three configuration types can have; This are 'DependentOption' and 'ResolveAtCompilation'.
 
