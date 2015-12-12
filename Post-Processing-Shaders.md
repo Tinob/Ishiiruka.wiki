@@ -337,6 +337,17 @@ float4 Rndfloat4()
 Helper functions to generate diferent types of random values.
 
 ***
+```c++
+float4 SampleBicubic(float2 location);
+float4 SampleBicubic(float2 location, float resolutionmultiplier);
+float4 SamplePrevBicubic(float2 location, int idx, float resolutionmultiplier);
+float4 SamplePrevBicubic(float2 location, int idx);
+float4 SamplePrevBicubic(float2 location);
+float4  SampleBicubic();
+```
+Color Sampling Functions using bicubic sample method.
+
+***
 ## Sample Shader
 ---
 ```c++
