@@ -52,6 +52,8 @@ The Stage block requires the definition of these settings
 Options *require* all three settings set at all times
 - **GUIName**
   - This is a string that will show up in the GUI for that corresponding option
+- **GUIDescription**
+  - This is a string that will show in the GUI in the description panel for that corresponding option
 - **OptionName**
   - This is a case sensitive unique identifier that is used in the post processing shader
   - You'll get errors if this isn't unique
@@ -64,6 +66,41 @@ Options *require* all three settings set at all times
     - DefaultValue = True
     - DefaultValue = 1
     - DefaultValue = 1.0, 1.0, 1.0, 1.0
+
+**GUIName** and **GUIDescription** localization
+This option can be localized depending on specific cultures. to replaze the default value for a specific culture just add a new key with a specific culture suffix. for example for spanish and german overrides:
+GUIName.SPA =
+GUIDescription.SPA = 
+GUIName.GER =
+GUIDescription.GER = 
+
+The available codes are:
+
+CATALAN ".CAT"
+CZECH ".CZE"
+GERMAN ".GER"
+ENGLISH ".ENG"
+SPANISH ".SPA"
+FRENCH, ".FRE"
+ITALIAN ".ITA"
+HUNGARIAN ".HUN"
+DUTCH ".DUT"
+NORWEGIAN BOKMAL ".NOR"
+POLISH ".POL"
+PORTUGUESE ".POR"
+PORTUGUESE BRAZILIAN ".BRA"
+SERBIAN ".SER"
+SWEDISH ".SWE"
+TURKISH ".TUR"	
+GREEK ".GRE"
+RUSSIAN ".RUS"
+HEBREW ".HEB"
+ARABIC ".ARA"
+FARSI ".FAR"
+KOREAN ".KOR"
+JAPANESE ".JAP"
+CHINESE SIMPLIFIED ".CHS"
+CHINESE TRADITIONAL ".CHT"
 
 There are two optional setting that all three configuration types can have; This are 'DependentOption' and 'ResolveAtCompilation'.
 
@@ -137,18 +174,21 @@ DependentOption = BEVEL
 ```c++
 float4 Sample();
 float  SampleDepth();
+float  SampleDepthRaw();
 float4 SamplePrev();
 float4 SamplePrev(int idx);
 ```
 Samples the current location.
 Sample returns a vector containing the colour of the current sample.
 SampleDepth the linear depth value.
+SampleDepthRaw the raw depth value.
 SamplePrev returns a vector containing the colour of the first input .
 SamplePrev(int) returns a vector containing the colour of a specific input.
 ***
 ```c++
 float4 SampleLocation(float2 location);
 float  SampleDepthLocation(float2 location);
+float  SampleDepthRawLocation(float2 location);
 float4 SamplePrevLocation();
 float4 SamplePrevLocation(int idx);
 ```
@@ -159,6 +199,7 @@ The sample range is 0.0 to 1.0 using the OpenGL coordinate system
 ```c++
 float4 SampleOffset(int2 offset);
 float  SampleDepthOffset(int2 offset);
+float  SampleDepthRawOffset(int2 offset);
 float4 SamplePrevOffset(int2 offset);
 float4 SamplePrevOffset(int idx, int2 offset);
 ```
@@ -169,6 +210,7 @@ The offset is in pixels instead of using UV coordinates.
 ```c++
 float4 SampleLayer(int l);
 float4 SampleDepthLayer(int l);
+float4 SampleDepthRawLayer(int l);
 ```
 This samples at a specific layer in the current location.
 The argument is a integer containing the layer index. this apply only when using 3d visualization.
@@ -177,6 +219,7 @@ the posible values are 0 or 1.
 ```c++
 float4 Sample(float2 loc, int l);
 float4 SampleDepth(float2 loc, int l);
+float4 SampleDepthRaw(float2 loc, int l);
 ```
 This samples at a "l" layer in "loc" location.
 "loc" is a float vector which contains the X Y coordinates of where to sample from.
