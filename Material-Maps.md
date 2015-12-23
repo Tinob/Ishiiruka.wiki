@@ -33,16 +33,16 @@ Enjoy and please make the games look amazing.
 List of supported Games (Strill a lot of games to be tested):
 Credits to rlaugh0095 for the testing
 
-Fragile Dreams-Full support
-Twilight Princess-Full Support
-Pikmin2-Full support
-Soul Calibur 2-Full Support
-Smash Bros brawl-Full Support
-Skyward Sword-Full support
-Luigi's Mansion-Full support
-Monster Hunter 3-Full Support
-Resident Evil 4-Full Support
-Fatal Frame:Mask of the full eclipse-Full Support
+- Fragile Dreams-Full support
+- Twilight Princess-Full Support
+- Pikmin2-Full support
+- Soul Calibur 2-Full Support
+- Smash Bros brawl-Full Support
+- Skyward Sword-Full support
+- Luigi's Mansion-Full support
+- Monster Hunter 3-Full Support
+- Resident Evil 4-Full Support
+- Fatal Frame:Mask of the full eclipse-Full Support
 
-Xenoblade Chronicles-Partial support (I haven't test much but I know I couldn't get anything in gaur plains to work, but I got cliffsides in colony 9 to work)
-Metroid Prime-Broken Support (only appears when you fire your arm cannon or in morph ball form
+- Xenoblade Chronicles-Partial support (I haven't test much but I know I couldn't get anything in gaur plains to work, but I got cliffsides in colony 9 to work)
+- Metroid Prime-Broken Support (only appears when you fire your arm cannon or in morph ball form
