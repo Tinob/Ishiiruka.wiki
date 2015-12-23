@@ -1,0 +1,31 @@
+Since Ishiiiruka 436 support for normal mapping and phong lighting has been added.
+To Support this additional textures are required:
+
+    Depth Texture: deviation distance from the plane. Values greater than 127 (byte) are above the surface.(still not used but will be required for future effects Smile)
+    -Name = <TextureID>.bump.extension
+    Normal Texture: normal map. Optional, if not present will be calculated from the bump texture.
+    -Name = <TextureID>.nrm.extension
+    Specular Texture : maps how polished is the surface of the material. A black (0) Texture will give as a result a opaque paper like material. White (255) will give a polished metallic like surface.
+    -Name = <TextureID>.spec.extension
+
+
+But adding all this textures will take a huge hit in memory usage so I pack them in a single texture with the following format:
+
+    Red Channel: Specular data 0-255 0=opaque 255=fully reflective specular exponent 64
+    Green Channel: Normal Y component unsigned (reduced from [-1.0 1.0] to [0.0 1.0])
+    Blue Channel: Bump map depth (reduced from [-1.0 1.0] to [0.0 1.0])
+    Alpha Channel: Normal X component unsigned (reduced from [-1.0 1.0] to [0.0 1.0])
+
+
+This file has the .nrm sufix to make them compatible with raw normals to make testing easy.
+
+But to make modders life a lot easy I developed a small tool you can get it here:
+
+https://goo.gl/B6y5rl
+
+This tool will read all the required textures from the source folder (including color textures that are required to test for size, format compatibility) and the output color/material texture will be stored with the same folder structure inside the destination folder.
+Please don't set source and destination to the same folder or your original textures will be destroyed.
+The tool is still an early beta so error reports and feature request are welcome.
+As a Plus the toll will automatically generate mips for textures that don't have them.
+
+Enjoy and please make the games look amazing
