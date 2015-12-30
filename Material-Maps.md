@@ -43,6 +43,6 @@ Credits to rlaugh0095 for the testing
 - Monster Hunter 3-Full Support
 - Resident Evil 4-Full Support
 - Fatal Frame:Mask of the full eclipse-Full Support
-
+- Super Mario Galaxy (1/2)-Full Support
 - Xenoblade Chronicles-Partial support (I haven't test much but I know I couldn't get anything in gaur plains to work, but I got cliffsides in colony 9 to work)
 - Metroid Prime-Broken Support (only appears when you fire your arm cannon or in morph ball form
