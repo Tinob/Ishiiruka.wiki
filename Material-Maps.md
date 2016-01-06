@@ -1,7 +1,7 @@
 Since Ishiiiruka 436 support for normal mapping and phong lighting has been added.
 To Support this additional textures are required:
 
-    Depth Texture: deviation distance from the plane. Values greater than 127 (byte) are above the surface.(still not used but will be required for future effects Smile)
+    Depth Texture: deviation distance from the plane. Values greater than 127 (byte) are above the surface. Needed for displacement mapping.
     -Name = <TextureID>.bump.extension
     Normal Texture: normal map. Optional, if not present will be calculated from the bump texture.
     -Name = <TextureID>.nrm.extension
@@ -21,12 +21,12 @@ This file has the .nrm sufix to make them compatible with raw normals to make te
 
 But to make modders life a lot easy I developed a small tool you can get it here:
 
-https://goo.gl/B6y5rl
+https://goo.gl/MpoRFK
 
 This tool will read all the required textures from the source folder (including color textures that are required to test for size, format compatibility) and the output color/material texture will be stored with the same folder structure inside the destination folder.
 Please don't set source and destination to the same folder or your original textures will be destroyed.
 The tool is still an early beta so error reports and feature request are welcome.
-As a Plus the toll will automatically generate mips for textures that don't have them.
+As a Plus the tooll will automatically generate mips for textures that don't have them, and can output compressed textures to reduce memory usage on the gpu.
 
 Enjoy and please make the games look amazing.
 
