@@ -452,6 +452,11 @@ MaxValue = 5.0
 StepAmount = 0.1
 DefaultValue = 1.0
 DependentOption = COLOR_BOOST
+[Pass]
+EntryPoint = main
+Input0=ColorBuffer
+Input0Filter=Linear
+Input0Mode=Clamp
 [/configuration]
 */
 
