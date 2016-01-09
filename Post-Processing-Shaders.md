@@ -32,8 +32,8 @@ The configuration inside this block is similar to how Windows' INI files work an
 - **[OptionRangeInteger]** or **[OptionRangeFloat]**
   - This is a integer or float range that is anywhere from one to four elements
   - This will show up as one to four sliders in the GUI
-- **[Stage]**
-  - Allows the definition of multiple Stages/Passes. Multi-pass algorithms are a powerful tool to allow complex effects that can’t be achieved in a single pass. Every stage must define and entry point.
+- **[Pass]**
+  - Allows the definition of multiple Passes. Multi-pass algorithms are a powerful tool to allow complex effects that can’t be achieved in a single pass. Every stage must define and entry point.
 
 The Stage block requires the definition of these settings
 
@@ -41,13 +41,24 @@ The Stage block requires the definition of these settings
   - Required name of the specific function that will implement the logic used, the keyword that designates the name of the entry point must be unique and cannot be repeated in other parts of the shader.
 - **OutputScale**
   - Optional float value, is a multiplier that scales the resolution of the output framebuffer used as destination for the stage. for example if  the output screen resolution is 1280x720 and you define a scale of 0.5 the stage will use a output framebuffer of 640x360 pixels.
-- **UseSourceResolution**
-  - Optional bool value, forces the use of the original EFB resolution as the base for the Stage output resolution.
 - **DependentOption**
   - Optional Keyword that points to the OptionName from an existing boolean option. If the option is disabled the stage will be skipped. This allows optimal performance skipping unused Stages.
-- **Inputs**
-  - Optional integer vector that allow the definition of the inputs of the Stage. The stages can only consume the output of up to four previous stages so for stage 4 the possible inputs are 0, 1, 2 and 3. If no inputs are defined the default value is the previous stage as first input.
-
+- **Input[Number]=[Parameter]**
+  - Set the configuration option for every input you can have up to 4 inputs for every pass.
+  - [Number] input pass id goes from 0 to 3
+  - [Parameter] set te parameters for the current input. Posible values are:
+    -  [ColorBuffer|DepthBuffer|Image|PreviousPass|PassX]
+      - ColorBuffer input comes from the original color buffer
+      - DepthBuffer input comes from the original depth buffer
+      - Image imput comes from an external image, the image must be located inside the shader folder. the path is configured with the Source Parameter.
+      - PreviousPass inputs comes from the inmediate previous pass  this input is invalid in the first pass.
+      - PassX id of the previous pass that is taken as an input is encoded in X.
+    -  Filter=[Nearest|Linear]
+      -  The filter used when sampling the specific input
+    -  Mode=[Clamp|Wrap|Border]
+      -  The mode used when sampling outside the internal textures coordinates.
+    - Source
+      -  Path where the source image is located. absolute or relative paths from the shader folder can be used.
 
 Options *require* all three settings set at all times
 - **GUIName**
