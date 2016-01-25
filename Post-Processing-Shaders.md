@@ -1,5 +1,5 @@
 Starting with Dolphin 4.0-2554 there has been work done to improve post processing shaders to allow more user  configurability without having to modify the shader sources themselves. In order to take advantage of these features, post processing shaders must be updated to take advantage of these new features.
-After that, Starting From Ishiiruka version 336 Compatibility with dx11 backend has been added allowing a better cross platform experience.
+After that, Starting From Ishiiruka version 336 Compatibility with dx11 backend has been added allowing a better cross platform experience. Then since Ishiiruka 524 a the post proccesing interface has been enchanged to support shader stacking and new function to make easy porting external shaders, all this Thanks to the work from stenzek.
 
 ## Staying Portable
 ---
