@@ -252,6 +252,46 @@ float2 GetFragmentCoord();
 Returns a float vector contain the current fragment coords offseted by 0.5.
 ***
 ```c++
+float2 GetViewportRect();
+```
+Returns a float vector contain the current vieport position.
+***
+```c++
+float2 GetWindowRect();
+```
+Returns a float vector contain the current window pos in the screen.
+***
+```c++
+float2 GetTargetRectOrigin();
+float2 GetTargetRectSize();
+```
+Returns the position and size of the target rectangle.
+***
+```c++
+float2 GetInputResolution(int index);
+float2 GetTargetRectSize(int index);
+```
+Returns the size data for a specific input.
+***
+```c++
+float2 GetTargetResolution(int index);
+float2 GetInvTargetResolution(int index);
+```
+Returns the size data for the target texture.
+***
+```c++
+float2 GetSourceRectOrigin();
+float2 GetSourceRectSize();
+```
+Returns the size and position data for the source rectangle.
+***
+```c++
+float2 GetTargetRectOrigin();
+float2 GetTargetRectSize();
+```
+Returns the size and position data for the Target rectangle.
+***
+```c++
 float4 ApplyGCGamma(float4 col);
 ```
 Apply the current native Gamma defined by the running game.
