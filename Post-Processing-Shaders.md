@@ -40,7 +40,7 @@ The Stage block requires the definition of these settings
 - **EntryPoint**
   - Required name of the specific function that will implement the logic used, the keyword that designates the name of the entry point must be unique and cannot be repeated in other parts of the shader.
 - **OutputScale**
-  - Optional float value, is a multiplier that scales the resolution of the output framebuffer used as destination for the stage. for example if  the output screen resolution is 1280x720 and you define a scale of 0.5 the stage will use a output framebuffer of 640x360 pixels.
+  - Optional float value, is a multiplier that scales the resolution of the framebuffer used as destination for the pass. for example if  the Input resolution is 1280x720 and you define a scale of 0.5 the pass will use a output framebuffer of 640x360 pixels.
 - **DependentOption**
   - Optional Keyword that points to the OptionName from an existing boolean option. If the option is disabled the stage will be skipped. This allows optimal performance skipping unused Stages.
 - **Input[Number]=[Parameter]**
