@@ -274,6 +274,12 @@ float2 GetTargetRectSize(int index);
 Returns the size data for a specific input.
 ***
 ```c++
+float2 GetPrevResolution();
+float2 GetInvPrevResolution();
+```
+Returns the size data for The previous pass if is configured as an input. If not it just returns the size of the first input.
+***
+```c++
 float2 GetTargetResolution(int index);
 float2 GetInvTargetResolution(int index);
 ```
