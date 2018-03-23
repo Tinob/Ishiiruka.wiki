@@ -22,7 +22,7 @@ This file has the .nrm sufix to make them compatible with raw normals to make te
 But to make modders life a lot easy I developed a small tool you can get it here:
 
 Ishiiruka-TextureEncoder
-https://goo.gl/5kU9rV
+https://goo.gl/STWPnB
 
 This tool will read all the required textures from the source folder (including color textures that are required to test for size, format compatibility) and the output color/material texture will be stored with the same folder structure inside the destination folder.
 Please don't set source and destination to the same folder or your original textures will be destroyed.
