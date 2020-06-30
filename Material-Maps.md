@@ -7,6 +7,8 @@ To Support this additional textures are required:
     -Name = <TextureID>.nrm.extension
     Specular Texture : maps how polished is the surface of the material. A black (0) Texture will give as a result a opaque paper like material. White (255) will give a polished metallic like surface.
     -Name = <TextureID>.spec.extension
+    Emissive Texture : maps materials that emits light. A color textures with the emissive pixels painted in the ligth color is used for this component.
+    -Name = <TextureID>.lum.extension
 
 
 But adding all this textures will take a huge hit in memory usage so I pack them in a single texture with the following format:
